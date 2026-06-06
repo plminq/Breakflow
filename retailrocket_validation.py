@@ -198,7 +198,7 @@ def main():
     xgb_roc_ci = bootstrap_ci(y_test, xgb_p, roc_auc_score)
     xgb_pr_min_ci = bootstrap_ci(1 - y_test, 1 - xgb_p, average_precision_score)
 
-    print("Training FABS Baseline...")
+    print("Training LogisticRegression...")
     sc = StandardScaler()
     X_tr_s = sc.fit_transform(X_train)
     X_te_s = sc.transform(X_test)
