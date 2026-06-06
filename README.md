@@ -14,7 +14,7 @@ To ensure full methodological transparency while preserving double-blind review 
 - **`data_schema.md`**: Description of the expected generic input columns.
 - **`extract_features.py`**: Implementation of the 23 behavioral micro-signals (Session Behavior, Temporal Rhythm, Error Signals, Navigation Patterns, User History).
 - **`train_truncated_model.py`**: The training pipeline demonstrating the temporal split, class imbalance handling, and truncated-prefix performance evaluation.
-- **`offline_replay.py`** & **`early_session_evaluation.py`**: The offline simulation scripts used to compute early-warning timing (e.g., median session time remaining at alert).
+- **`offline_replay.py`**: The offline simulation scripts used to compute early-warning timing (e.g., median session time remaining at alert).
 - **`retailrocket_validation.py`**: Public data replication script using the Kaggle RetailRocket dataset.
 
 ### Setup and Requirements
